@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "src": "maxway/wsgi.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "maxway/wsgi.py"
+    }
+  ]
+}
